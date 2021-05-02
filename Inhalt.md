@@ -1,1 +1,1 @@
--
+Das Quest-Framework ist ein Projekt zum realisieren von Dynamischen Quests auf unserem Server.
