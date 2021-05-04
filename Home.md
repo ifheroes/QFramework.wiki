@@ -6,5 +6,5 @@ Willkommen im Wiki des QFramework.
 >
 > * [Aufbau](https://github.com/ifheroes/QFramework/wiki/Aufbau)
 >
-> * [Externe Plugins und APIs](https://github.com/ifheroes/QFramework/wiki/Aufbau)
+> * [Externe Plugins und APIs](https://github.com/ifheroes/QFramework/wiki/Inhalt)
 >
